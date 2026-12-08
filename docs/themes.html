@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>按主题复习 · 广医公管考研案例库</title>
+<style>
+:root{--paper:#f5f0e6;--card:#fffdf8;--ink:#1d2a26;--ink2:#40514a;--muted:#7c8982;--line:#e4ddce;--accent:#0f6b5c;--accent2:#b7791f;--shadow:0 12px 30px rgba(22,45,38,.07)}
+html[data-theme="dark"]{--paper:#101714;--card:#17221d;--ink:#e9efe9;--ink2:#c7d2cb;--muted:#93a69d;--line:#2b3a33;--accent:#7cc7b0;--accent2:#e0a84e;--shadow:0 12px 30px rgba(0,0,0,.25)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;line-height:1.7}
+a{color:var(--accent);text-decoration:none}
+.top{position:sticky;top:0;z-index:20;background:rgba(245,240,230,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+html[data-theme="dark"] .top{background:rgba(16,23,20,.94)}
+.top-inner{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--accent)}.spacer{flex:1}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer}
+.hero{max-width:1180px;margin:0 auto;padding:28px 18px 8px}
+.kicker{display:inline-block;border:1px dashed var(--accent2);color:var(--accent2);border-radius:999px;padding:4px 11px;font-size:12px}
+h1{font-size:30px;margin:12px 0 4px}.lead{color:var(--ink2);margin:0}
+.nav{max-width:1180px;margin:14px auto;padding:0 18px;display:flex;gap:8px;flex-wrap:wrap}
+.nav a{font-size:12px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 10px;color:var(--ink2)}
+.search{max-width:1180px;margin:10px auto;padding:0 18px}
+.search input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:14px;outline:none}
+main{max-width:1180px;margin:0 auto;padding:0 18px 60px}
+.theme-section{margin:26px 0;scroll-margin-top:70px}
+.theme-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:12px}
+.eyebrow{font-size:10px;letter-spacing:2px;color:var(--accent2)}
+h2{font-size:21px;margin:4px 0}.theme-head p{margin:0;color:var(--muted);font-size:13px}
+.count{font-size:12px;color:var(--muted);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.case-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;box-shadow:var(--shadow);color:var(--ink);transition:.15s}
+.case-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.case-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}
+.day{color:var(--accent2);font-weight:700}h3{font-size:14px;line-height:1.6;margin:7px 0}
+.tags{display:flex;gap:4px;flex-wrap:wrap}.tag{font-size:10px;border:1px solid var(--line);border-radius:999px;padding:1px 7px;color:var(--muted)}
+.open{display:inline-block;margin-top:8px;font-size:11px;color:var(--accent)}
+.foot{max-width:1180px;margin:0 auto;padding:18px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+@media(max-width:640px){h1{font-size:23px}.hero{padding-top:18px}.theme-head{align-items:flex-start}.case-card{padding:11px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="top-inner"><a class="brand" href="index.html">🏥 广医公管考研案例库</a><span class="spacer"></span><a class="btn" href="index.html">按日期归档</a><button class="btn" onclick="toggleTheme()">切换深色</button></div></div>
+<div class="hero"><span class="kicker">按主题复习 · 不再按日期翻</span><h1>主题知识树</h1><p class="lead">把每天案例归入 10 个主题；日期只做出处，点击卡片回到当天完整内容。</p></div>
+<div class="nav"><a href="#t1">🏥 公立医院高质量发展</a><a href="#t2">🪜 分级诊疗与县域医共体</a><a href="#t3">💳 医保支付、省级统筹与基金监管</a><a href="#t4">🩺 医疗服务模式与质量安全</a><a href="#t5">🏘️ 基层卫生与医防融合</a><a href="#t6">🧑‍⚕️ 医院组织与人力资源</a><a href="#t7">🤖 数字健康与 AI 医疗</a><a href="#t8">🛏️ 老龄化、长护险与医养结合</a><a href="#t9">📜 卫生政策与治理</a><a href="#t10">🎯 考前综合与跨学科预测</a></div>
+<div class="search"><input id="q" placeholder="搜索主题、案例、考点关键词……" oninput="filterCards(this.value)"></div>
+<main id="sections"><section class="theme-section" id="t1">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>🏥 公立医院高质量发展</h2><p>薪酬、国考、DRG、运营、绩效、公益性、价格改革</p></div><span class="count">6 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-2" data-text="上海5家医院薪酬改革；医生倦怠；国考；长护险；免陪试点 薪酬 倦怠 国考 长护险">
+  <div class="case-meta"><span class="day">第2天</span><span>2026-11-21</span></div>
+  <h3>上海5家医院薪酬改革；医生倦怠；国考；长护险；免陪试点</h3>
+  <div class="tags"><span class="tag">薪酬</span><span class="tag">倦怠</span><span class="tag">国考</span><span class="tag">长护险</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-5" data-text="医院运营与价格改革；门诊共济；MDT与强基中医药 运营 价格 门诊共济">
+  <div class="case-meta"><span class="day">第5天</span><span>2026-11-24</span></div>
+  <h3>医院运营与价格改革；门诊共济；MDT与强基中医药</h3>
+  <div class="tags"><span class="tag">运营</span><span class="tag">价格</span><span class="tag">门诊共济</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-6" data-text="北大医院DRG精益运营；护士倦怠；双中心；罕见病用药 DRG 双中心 罕见病">
+  <div class="case-meta"><span class="day">第6天</span><span>2026-11-25</span></div>
+  <h3>北大医院DRG精益运营；护士倦怠；双中心；罕见病用药</h3>
+  <div class="tags"><span class="tag">DRG</span><span class="tag">双中心</span><span class="tag">罕见病</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-12" data-text="公立医院高质量发展；MDT；生育保险；公共数据授权 MDT 生育保险 公共数据">
+  <div class="case-meta"><span class="day">第12天</span><span>2026-12-01</span></div>
+  <h3>公立医院高质量发展；MDT；生育保险；公共数据授权</h3>
+  <div class="tags"><span class="tag">MDT</span><span class="tag">生育保险</span><span class="tag">公共数据</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-16" data-text="DRG精益运营；医生倦怠61%；国考；81城市医疗集团；医保影像云 DRG 医生倦怠 国考 城市集团">
+  <div class="case-meta"><span class="day">第16天</span><span>2026-12-05</span></div>
+  <h3>DRG精益运营；医生倦怠61%；国考；81城市医疗集团；医保影像云</h3>
+  <div class="tags"><span class="tag">DRG</span><span class="tag">医生倦怠</span><span class="tag">国考</span><span class="tag">城市集团</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-19" data-text="公立医院高质量发展：薪酬、国考、医保法、即时结算 薪酬 倦怠 国考 医保法 即时结算">
+  <div class="case-meta"><span class="day">第19天</span><span>2026-12-08</span></div>
+  <h3>公立医院高质量发展：薪酬、国考、医保法、即时结算</h3>
+  <div class="tags"><span class="tag">薪酬</span><span class="tag">倦怠</span><span class="tag">国考</span><span class="tag">医保法</span><span class="tag">即时结算</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section><section class="theme-section" id="t2">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>🪜 分级诊疗与县域医共体</h2><p>基层首诊、县域医共体、城市医疗集团、双中心、家庭医生、资源下沉</p></div><span class="count">4 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-4" data-text="县域医共体统一法人；家庭医生签约“六个拓展” 县域医共体 家庭医生">
+  <div class="case-meta"><span class="day">第4天</span><span>2026-11-23</span></div>
+  <h3>县域医共体统一法人；家庭医生签约“六个拓展”</h3>
+  <div class="tags"><span class="tag">县域医共体</span><span class="tag">家庭医生</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-7" data-text="81城市紧密型城市医疗集团；医保影像云跨省调阅 城市医疗集团 影像云">
+  <div class="case-meta"><span class="day">第7天</span><span>2026-11-26</span></div>
+  <h3>81城市紧密型城市医疗集团；医保影像云跨省调阅</h3>
+  <div class="tags"><span class="tag">城市医疗集团</span><span class="tag">影像云</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-14" data-text="县域卫生服务利用；医防融合团队；广州分级诊疗；医疗纠纷政策工具 县域 医防融合 分级诊疗">
+  <div class="case-meta"><span class="day">第14天</span><span>2026-12-03</span></div>
+  <h3>县域卫生服务利用；医防融合团队；广州分级诊疗；医疗纠纷政策工具</h3>
+  <div class="tags"><span class="tag">县域</span><span class="tag">医防融合</span><span class="tag">分级诊疗</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-20" data-text="分级诊疗与县域医共体：家庭医生、医防融合、城市集团、长护险 县域医共体 家庭医生 长护险">
+  <div class="case-meta"><span class="day">第20天</span><span>2026-12-09</span></div>
+  <h3>分级诊疗与县域医共体：家庭医生、医防融合、城市集团、长护险</h3>
+  <div class="tags"><span class="tag">县域医共体</span><span class="tag">家庭医生</span><span class="tag">长护险</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section><section class="theme-section" id="t3">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>💳 医保支付、省级统筹与基金监管</h2><p>DRG/DIP、集采、即时结算、省级统筹、医保法、异地就医、基金监管</p></div><span class="count">5 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-3" data-text="第十二批国家集采与直接结算：降价—稳供—提质 集采 支付 基层">
+  <div class="case-meta"><span class="day">第3天</span><span>2026-11-22</span></div>
+  <h3>第十二批国家集采与直接结算：降价—稳供—提质</h3>
+  <div class="tags"><span class="tag">集采</span><span class="tag">支付</span><span class="tag">基层</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-8" data-text="医保基金即时结算；护士离职；基本公卫；药价治理 即时结算 护士离职 公卫">
+  <div class="case-meta"><span class="day">第8天</span><span>2026-11-27</span></div>
+  <h3>医保基金即时结算；护士离职；基本公卫；药价治理</h3>
+  <div class="tags"><span class="tag">即时结算</span><span class="tag">护士离职</span><span class="tag">公卫</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-15" data-text="异地就医90%；上海薪酬；多院区沟通；检查互认；社区能力 异地结算 薪酬 互认 社区">
+  <div class="case-meta"><span class="day">第15天</span><span>2026-12-04</span></div>
+  <h3>异地就医90%；上海薪酬；多院区沟通；检查互认；社区能力</h3>
+  <div class="tags"><span class="tag">异地结算</span><span class="tag">薪酬</span><span class="tag">互认</span><span class="tag">社区</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-18" data-text="免陪照护；MDT；双中心；集采；医保即时结算 免陪 MDT 双中心 集采 即时结算">
+  <div class="case-meta"><span class="day">第18天</span><span>2026-12-07</span></div>
+  <h3>免陪照护；MDT；双中心；集采；医保即时结算</h3>
+  <div class="tags"><span class="tag">免陪</span><span class="tag">MDT</span><span class="tag">双中心</span><span class="tag">集采</span><span class="tag">即时结算</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-21" data-text="医保支付、集采与省级统筹；DRG/DIP；基金监管；双中心 集采 DRG 省级统筹 基金监管">
+  <div class="case-meta"><span class="day">第21天</span><span>2026-12-10</span></div>
+  <h3>医保支付、集采与省级统筹；DRG/DIP；基金监管；双中心</h3>
+  <div class="tags"><span class="tag">集采</span><span class="tag">DRG</span><span class="tag">省级统筹</span><span class="tag">基金监管</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section><section class="theme-section" id="t4">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>🩺 医疗服务模式与质量安全</h2><p>MDT、免陪照护、安宁疗护、检查互认、知情同意、质量安全</p></div><span class="count">3 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-13" data-text="安宁疗护；免陪照护；护士激情/倦怠；知情不同意；价格立项指南 安宁疗护 免陪 知情同意 价格">
+  <div class="case-meta"><span class="day">第13天</span><span>2026-12-02</span></div>
+  <h3>安宁疗护；免陪照护；护士激情/倦怠；知情不同意；价格立项指南</h3>
+  <div class="tags"><span class="tag">安宁疗护</span><span class="tag">免陪</span><span class="tag">知情同意</span><span class="tag">价格</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-22" data-text="医疗服务模式：免陪、MDT、安宁疗护、长护险支付 免陪 MDT 安宁疗护 长护险">
+  <div class="case-meta"><span class="day">第22天</span><span>2026-12-11</span></div>
+  <h3>医疗服务模式：免陪、MDT、安宁疗护、长护险支付</h3>
+  <div class="tags"><span class="tag">免陪</span><span class="tag">MDT</span><span class="tag">安宁疗护</span><span class="tag">长护险</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-25" data-text="质量安全与医患关系：知情同意、检查互认、医疗纠纷、基金监管 质量安全 知情同意 检查互认 纠纷">
+  <div class="case-meta"><span class="day">第25天</span><span>2026-12-14</span></div>
+  <h3>质量安全与医患关系：知情同意、检查互认、医疗纠纷、基金监管</h3>
+  <div class="tags"><span class="tag">质量安全</span><span class="tag">知情同意</span><span class="tag">检查互认</span><span class="tag">纠纷</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section><section class="theme-section" id="t5">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>🏘️ 基层卫生与医防融合</h2><p>基本公卫、家庭医生、社区能力、慢病管理、医防融合、基层人才</p></div><span class="count">1 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-23" data-text="基层卫生、家庭医生与医防融合；社区能力；医保资金统筹 基本公卫 家庭医生 医防融合">
+  <div class="case-meta"><span class="day">第23天</span><span>2026-12-12</span></div>
+  <h3>基层卫生、家庭医生与医防融合；社区能力；医保资金统筹</h3>
+  <div class="tags"><span class="tag">基本公卫</span><span class="tag">家庭医生</span><span class="tag">医防融合</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section><section class="theme-section" id="t6">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>🧑‍⚕️ 医院组织与人力资源</h2><p>多院区、组织沟通、薪酬编制、护士倦怠、领导力、团队协作</p></div><span class="count">2 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-1" data-text="北大医院大兴院区多院区协同；广东县域医共体与按病种付费 多院区 县域医共体">
+  <div class="case-meta"><span class="day">第1天</span><span>2026-11-20</span></div>
+  <h3>北大医院大兴院区多院区协同；广东县域医共体与按病种付费</h3>
+  <div class="tags"><span class="tag">多院区</span><span class="tag">县域医共体</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-24" data-text="医院组织与人力：多院区、护士倦怠、薪酬编制、现金流 多院区 护士倦怠 薪酬编制">
+  <div class="case-meta"><span class="day">第24天</span><span>2026-12-13</span></div>
+  <h3>医院组织与人力：多院区、护士倦怠、薪酬编制、现金流</h3>
+  <div class="tags"><span class="tag">多院区</span><span class="tag">护士倦怠</span><span class="tag">薪酬编制</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section><section class="theme-section" id="t7">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>🤖 数字健康与 AI 医疗</h2><p>智慧医院、AI 辅助诊疗、医保影像云、数据治理、数字医保</p></div><span class="count">3 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-10" data-text="AI+医疗治理三角；本周高频复盘与跨学科材料 AI治理 复盘">
+  <div class="case-meta"><span class="day">第10天</span><span>2026-11-29</span></div>
+  <h3>AI+医疗治理三角；本周高频复盘与跨学科材料</h3>
+  <div class="tags"><span class="tag">AI治理</span><span class="tag">复盘</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-11" data-text="AI辅助诊断与检查互认；社区能力；异地就医直接结算 AI 互认 社区 异地">
+  <div class="case-meta"><span class="day">第11天</span><span>2026-11-30</span></div>
+  <h3>AI辅助诊断与检查互认；社区能力；异地就医直接结算</h3>
+  <div class="tags"><span class="tag">AI</span><span class="tag">互认</span><span class="tag">社区</span><span class="tag">异地</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-26" data-text="数字健康与AI：智慧医院、AI+医疗、影像云、数据治理、数字医保 AI 智慧医院 影像云 数据治理">
+  <div class="case-meta"><span class="day">第26天</span><span>2026-12-15</span></div>
+  <h3>数字健康与AI：智慧医院、AI+医疗、影像云、数据治理、数字医保</h3>
+  <div class="tags"><span class="tag">AI</span><span class="tag">智慧医院</span><span class="tag">影像云</span><span class="tag">数据治理</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section><section class="theme-section" id="t8">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>🛏️ 老龄化、长护险与医养结合</h2><p>长护险、失能评估、医养结合、安宁疗护、居家照护</p></div><span class="count">3 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-9" data-text="长护险入法后的照护体系；医共体组织沟通；双中心；医保法实施 长护险 双中心 医保法">
+  <div class="case-meta"><span class="day">第9天</span><span>2026-11-28</span></div>
+  <h3>长护险入法后的照护体系；医共体组织沟通；双中心；医保法实施</h3>
+  <div class="tags"><span class="tag">长护险</span><span class="tag">双中心</span><span class="tag">医保法</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-17" data-text="免陪照护；护士离职；基本公卫99元；医保法实施；长护险入法 免陪 护士离职 公卫 长护险">
+  <div class="case-meta"><span class="day">第17天</span><span>2026-12-06</span></div>
+  <h3>免陪照护；护士离职；基本公卫99元；医保法实施；长护险入法</h3>
+  <div class="tags"><span class="tag">免陪</span><span class="tag">护士离职</span><span class="tag">公卫</span><span class="tag">长护险</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-27" data-text="老龄化与长护险：医养结合、安宁疗护团队、省级统筹 长护险 医养结合 省级统筹">
+  <div class="case-meta"><span class="day">第27天</span><span>2026-12-16</span></div>
+  <h3>老龄化与长护险：医养结合、安宁疗护团队、省级统筹</h3>
+  <div class="tags"><span class="tag">长护险</span><span class="tag">医养结合</span><span class="tag">省级统筹</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section><section class="theme-section" id="t10">
+  <div class="theme-head"><div><div class="eyebrow">THEME</div><h2>🎯 考前综合与跨学科预测</h2><p>五科高频、跨科材料题、考前速查、答题模板</p></div><span class="count">2 天</span></div>
+  <div class="grid"><a class="case-card" href="index.html#day-28" data-text="考前综合预测：公立医院战略、组织韧性、双中心、政策工具、多层次保障 考前综合 五科高频">
+  <div class="case-meta"><span class="day">第28天</span><span>2026-12-17</span></div>
+  <h3>考前综合预测：公立医院战略、组织韧性、双中心、政策工具、多层次保障</h3>
+  <div class="tags"><span class="tag">考前综合</span><span class="tag">五科高频</span></div>
+  <span class="open">打开当天案例 →</span>
+</a><a class="case-card" href="index.html#day-29" data-text="考前最后一期：五科Top20速查+3道跨学科预测材料题 考前最后一期 Top20 材料题">
+  <div class="case-meta"><span class="day">第29天</span><span>2026-12-18</span></div>
+  <h3>考前最后一期：五科Top20速查+3道跨学科预测材料题</h3>
+  <div class="tags"><span class="tag">考前最后一期</span><span class="tag">Top20</span><span class="tag">材料题</span></div>
+  <span class="open">打开当天案例 →</span>
+</a></div>
+</section></main>
+<div class="foot">共 29 天案例，归入 10 个主题。旧日期链接保留；可按主题交叉复习。</div>
+<script>
+function toggleTheme(){const h=document.documentElement;h.dataset.theme=h.dataset.theme==='dark'?'light':'dark';}
+function filterCards(q){
+  q=(q||'').trim().toLowerCase();
+  document.querySelectorAll('.theme-section').forEach(sec=>{
+    let visible=0;
+    sec.querySelectorAll('.case-card').forEach(card=>{
+      const ok=!q || card.dataset.text.toLowerCase().includes(q);
+      card.style.display=ok?'block':'none'; if(ok)visible++;
+    });
+    sec.style.display=visible?'block':'none';
+  });
+}
+</script>
+</body>
+</html>
